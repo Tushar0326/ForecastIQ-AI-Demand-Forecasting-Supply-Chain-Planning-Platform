@@ -13,7 +13,7 @@ STATS_PATH = os.path.join(BASE_DIR, "models", "demand_stats.csv")
 model = joblib.load(MODEL_PATH)
 FEATURES = json.load(open(FEATURES_PATH))
 demand_stats = pd.read_csv(STATS_PATH)
-df["date"] = pd.to_datetime(df["date"])
+
 
 LEAD_TIME_DAYS = 7
 SERVICE_LEVEL_Z = 1.65
