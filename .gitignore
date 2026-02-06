@@ -1,4 +1,7 @@
-# Ignore processed datasets (can be regenerated)
+# Processed / generated data
 data/processed/
-*.csv
+
+# Python cache
+__pycache__/
+*.pyc
 
