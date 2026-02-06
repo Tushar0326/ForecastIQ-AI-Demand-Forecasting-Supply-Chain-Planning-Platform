@@ -1,2 +1,4 @@
-# Ignore large processed datasets
+# Ignore processed datasets (can be regenerated)
 data/processed/
+*.csv
+
